@@ -110,3 +110,4 @@ Carthage/
 # SPM
 .swiftpm/
 Package.resolved
+.kotlin/
